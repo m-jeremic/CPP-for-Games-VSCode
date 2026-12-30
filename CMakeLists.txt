@@ -28,3 +28,4 @@ endif()
 # Add individual projects
 add_subdirectory(HelloWorld)
 add_subdirectory(IO)
+add_subdirectory(Greetings)
