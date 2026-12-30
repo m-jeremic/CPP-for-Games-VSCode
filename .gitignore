@@ -35,3 +35,6 @@ Makefile
 *.vcxproj
 *.vcxproj.filters
 *.sln
+
+# projects
+IO/

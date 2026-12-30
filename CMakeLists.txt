@@ -27,8 +27,4 @@ endif()
 
 # Add individual projects
 add_subdirectory(HelloWorld)
-
-# mingw: compile with cmake -S . -B build-gcc -G "MinGW Makefiles"
-# or cmake -S . -B build-gcc -G "MinGW Makefiles"  -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ 
-# then cmake --build build-gcc 
-# clean with ./clean.ps1
+add_subdirectory(IO)
