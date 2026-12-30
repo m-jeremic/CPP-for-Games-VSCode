@@ -1,0 +1,37 @@
+# CMake build directories
+build/
+cmake-build-*/
+
+# Compiled binaries
+**/bin/
+
+# Visual Studio Code
+.vscode/
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.lib
+*.a
+*.so
+*.dll
+*.dylib
+
+# Executables
+*.exe
+
+# Build directories
+**/build/
+**/build-*/
+**/bin/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.vcxproj
+*.vcxproj.filters
+*.sln
