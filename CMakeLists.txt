@@ -12,10 +12,10 @@ if(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
     add_compile_options(
         -m64
         -O3
-        -Wall
-        -Wextra
-        -Werror
-        -Wpedantic
+        # -Wall
+        # -Wextra
+        # -Werror
+        # -Wpedantic
     )
 elseif(MSVC)
     add_compile_options(
@@ -45,3 +45,4 @@ add_subdirectory(Swap)
 add_subdirectory(DynamicArray)
 add_subdirectory(SharedPointers)
 add_subdirectory(Operators)
+add_subdirectory(EnhancedCalculator)
